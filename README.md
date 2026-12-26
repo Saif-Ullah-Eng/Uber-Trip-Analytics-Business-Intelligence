@@ -26,5 +26,5 @@
 
 >> How to Run the Analysis
 
-  	1. Clone this repository:
+  	1. Clone this repository:https://github.com/Saif-Ullah-Eng/Uber-Trip-Analytics-Business-Intelligence.git
    
